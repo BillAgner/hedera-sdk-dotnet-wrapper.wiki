@@ -4,5 +4,7 @@ To use the hedera-sdk-dotnet-wrapper.DLL just include it in any .NET project and
 
 In order to compile this hedera-sdk-dotnet-wrapper solution, the hedera-sdk-c project should be cloned at the same directory level as this project. References to the additional include directories and library are set for this directory structure.
 
-c:\code\hedera-sdk-c
+
+c:\code\hedera-sdk-c 
+
 c:\code\hedera-sdk-dotnet-wrapper
